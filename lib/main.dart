@@ -1,5 +1,6 @@
 import 'package:flutter/material.dart';
 import 'package:riverpod_freezed/pages/collection_page.dart';
+import 'package:riverpod_freezed/pages/method_page.dart';
 import 'package:riverpod_freezed/widgets/custom_button.dart';
 
 import 'pages/person_page.dart';
@@ -32,6 +33,7 @@ class MyHomePage extends StatelessWidget {
             CustomButton(title: "Person", child: PersonPage()),
 
             CustomButton(title: "Collections", child: CollectionPage()),
+            CustomButton(title: "Method", child: MethodPage()),
           ],
         ),
       ),

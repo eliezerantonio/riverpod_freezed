@@ -4,6 +4,8 @@ part 'method.freezed.dart';
 
 @freezed
 abstract class Method with _$Method {
+  const Method._();
+
   const factory Method(String methodName, {double? version}) = _Method;
 
   void printMethod() {
