@@ -1,0 +1,12 @@
+import 'package:freezed_annotation/freezed_annotation.dart';
+
+part 'method.freezed.dart';
+
+@freezed
+abstract class Method with _$Method {
+  const factory Method(String methodName, {double? version}) = _Method;
+
+  void printMethod() {
+    print("$methodName: ${version ?? 0.0}");
+  }
+}
